@@ -153,7 +153,7 @@ export const page = (t, ctx) => {
   <section id="contact" class="contact grid-bg"><div class="wrap">
     <h2 class="display">${esc(t.contact.title)}${cursor}</h2>
     <div class="panel">${panelBar('contacts.py', t.labels.lines)}
-      <ul class="contacts">${each(links, ([k, href, label]) => `<li><a href="${esc(href)}"><span>${k}</span> <strong>${esc(label)}</strong>${icons.arrow}</a></li>`)}</ul>
+      <ul class="contacts">${each(links, ([k, href, label]) => `<li><a href="${esc(href)}"><span>${k}</span> <strong>${esc(label).replace(/^github\.com\//, '<b class="host">$&</b>')}</strong>${icons.arrow}</a></li>`)}</ul>
     </div>
     <footer><span>${esc(t.footer)}</span><span>${esc(t.role)}</span></footer>
   </div></section>

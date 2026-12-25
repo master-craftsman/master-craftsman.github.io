@@ -19,9 +19,11 @@ a { color: inherit; text-decoration: none; }
 img { display: block; width: 100%; height: auto; }
 :focus-visible { outline: 3px solid var(--success); outline-offset: 3px; }
 
-h1, .display { font-size: var(--display); font-weight: 700; line-height: 1.08; letter-spacing: -.02em; }
+h1, .display { font-size: var(--display); font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
 h2 { font-size: var(--h2); font-weight: 700; line-height: 1.15; letter-spacing: -.02em; }
 h3 { font-size: var(--h3); font-weight: 600; line-height: 1.35; }
+
+.status, .eyebrow, .nav a, .panel-note, .panel-tab, .job-when, .job-location, .badge, .entry .entry-note, footer { line-height: 1.4; }
 
 .wrap { width: 100%; max-width: calc(1248px + 2 * var(--page)); margin-inline: auto; padding-inline: var(--page); }
 .icon { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -68,7 +70,7 @@ h3 { font-size: var(--h3); font-weight: 600; line-height: 1.35; }
 .hero { padding: var(--header) 0 56px; }
 .hero-main { display: grid; gap: 40px; padding-block: 40px 32px; }
 .hero-main > * { min-width: 0; }
-.eyebrow { margin-top: 12px; color: var(--text-2); font-size: var(--label); font-weight: 500; }
+.eyebrow { display: none; }
 h1 { margin-top: 24px; }
 .lead { max-width: 620px; margin-top: 24px; color: var(--text-2); }
 .actions { display: grid; gap: 12px; margin-top: 24px; }
@@ -110,18 +112,18 @@ section { padding-block: var(--section); }
 .job > * { min-width: 0; }
 .job-when { color: var(--text-2); font-size: var(--label); font-weight: 500; }
 .job-title, .job-results { grid-column: 1 / -1; }
-.job-company { margin-top: 8px; color: var(--accent); font-weight: 600; }
-.job-location { margin-top: 8px; color: var(--text-2); }
-.job-about { margin-top: 8px; color: var(--accent); }
+.job-company { margin-top: 10px; color: var(--accent); font-weight: 600; }
+.job-location { margin-top: 10px; color: var(--text-2); line-height: 1.55; }
+.job-about { margin-top: 10px; color: var(--accent); }
 .job-results { display: grid; gap: 10px; color: var(--text-2); }
 .job-results li { position: relative; padding-left: calc(1ch + 12px); }
 .job-results li::before { content: "–"; content: "–" / ""; position: absolute; left: 0; color: var(--accent); }
-.badge { grid-area: 1 / 2; display: flex; align-items: center; gap: 8px; height: 1.55em; color: var(--accent); }
+.badge { grid-area: 1 / 2; display: flex; align-items: center; gap: 8px; height: 1.4em; color: var(--accent); }
 .badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
 .badge.is-running { color: var(--success); }
 
 .skill-group { display: grid; gap: 16px; padding-block: 24px; border-top: 1px solid var(--line); }
-.skill-group h3 { color: var(--text-2); font-size: var(--body); line-height: 1.6; }
+.skill-group h3 { color: var(--text-2); font-size: var(--body); line-height: inherit; }
 .skill-group ul { display: flex; flex-wrap: wrap; align-content: start; gap: 10px; }
 .skill-group li { display: flex; align-items: center; min-height: 44px; padding: 4px 15px; border: 1px solid var(--accent); }
 
@@ -136,8 +138,8 @@ section { padding-block: var(--section); }
 .contacts a { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 16px; transition: background-color .15s; }
 .contacts a:hover { background: var(--surface-2); }
 .contacts span { flex: none; width: 84px; color: var(--accent); }
-.contacts strong { flex: 1; min-width: 0; font-size: .8125rem; font-weight: 600; overflow-wrap: anywhere; }
-.contacts .icon { display: none; }
+.contacts strong { flex: 1; min-width: 0; font-size: var(--label); font-weight: 600; overflow-wrap: anywhere; }
+.contacts .icon, .contacts .host { display: none; }
 footer { display: grid; gap: 8px; margin-top: 32px; color: var(--text-2); font-size: var(--label); font-weight: 500; }
 
 @media (min-width: 700px) {
@@ -145,6 +147,7 @@ footer { display: grid; gap: 8px; margin-top: 32px; color: var(--text-2); font-s
   .actions { display: flex; flex-wrap: wrap; gap: 16px; }
   .quick-links { display: flex; flex-wrap: wrap; gap: 0 32px; }
   .contacts .icon { display: block; width: 24px; height: 24px; color: var(--accent); }
+  .contacts .host { display: inline; }
   .contacts a { gap: 24px; padding-inline: 24px; }
   .contacts span { width: 140px; }
   .contacts strong { font-size: var(--h3); }
@@ -154,6 +157,7 @@ footer { display: grid; gap: 8px; margin-top: 32px; color: var(--text-2); font-s
 @media (min-width: 1180px) {
   :root { --display: clamp(5rem, 6.7vw, 6rem); --h2: 3rem; --h3: 1.5rem; --body: 1.125rem; --section: 112px; --cell: 156px; --header: 88px; }
   body { line-height: 1.6; }
+  h1, .display { line-height: 1.05; }
 
   /* Сетка идёт от центра: край контента (1248px) попадает ровно на линию. */
   .grid-bg { --grid-x: calc(50% + 78px); }
@@ -166,10 +170,10 @@ footer { display: grid; gap: 8px; margin-top: 32px; color: var(--text-2); font-s
 
   .hero { padding-bottom: 96px; }
   .hero-main { grid-template-columns: 1fr 390px; align-items: center; gap: 64px; padding-block: 80px 64px; }
-  .eyebrow { margin: 0; color: var(--text); letter-spacing: .1em; text-transform: uppercase; }
+  .eyebrow { display: block; font-size: var(--label); font-weight: 500; letter-spacing: .1em; text-transform: uppercase; }
   .eyebrow span { margin-inline: .6em; }
   h1, .lead, .actions { margin-top: 32px; }
-  .quick-links { margin-top: 24px; }
+  .quick-links { margin-top: 32px; }
   .code { gap: 16px; padding: 28px 24px; counter-reset: line; }
   .code div { gap: 20px; counter-increment: line; }
   .code div::before { content: counter(line, decimal-leading-zero); color: var(--line); }
@@ -187,7 +191,7 @@ footer { display: grid; gap: 8px; margin-top: 32px; color: var(--text-2); font-s
   .job { grid-template-columns: 180px 350px 1fr 104px; gap: 32px; padding-block: 32px; }
   .job-title, .job-results { grid-column: auto; }
   .job { position: relative; }
-  .job-location { position: absolute; top: calc(36px + 1.6 * var(--label)); left: 0; width: 180px; margin: 0; color: var(--accent); font-size: var(--label); font-weight: 500; }
+  .job-location { position: absolute; top: calc(38px + 1.4 * var(--label)); left: 0; width: 180px; margin: 0; color: var(--accent); font-size: var(--label); font-weight: 500; line-height: 1.4; }
   .job-company, .job-about { margin-top: 6px; }
   .job-about { color: var(--text-2); }
   .badge { grid-area: 1 / 4; justify-content: end; }
