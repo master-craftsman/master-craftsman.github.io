@@ -1,0 +1,373 @@
+{
+  "name": "Arman Beokash",
+  "section-summary": {
+    "en": "Summary",
+    "ru": "О себе"
+  },
+  "section-experience": {
+    "en": "Experience",
+    "ru": "Опыт работы"
+  },
+  "section-skills": {
+    "en": "Skills",
+    "ru": "Навыки"
+  },
+  "section-education": {
+    "en": "Education",
+    "ru": "Образование"
+  },
+  "nav-contact": {
+    "en": "Contact",
+    "ru": "Контакты"
+  },
+  "status": {
+    "en": "NOW AT TOYOU",
+    "ru": "СЕЙЧАС В TOYOU"
+  },
+  "eyebrow": {
+    "en": "ARMAN BEOKASH  //  SDET  //  REMOTE",
+    "ru": "ARMAN BEOKASH  //  SDET  //  УДАЛЁННО"
+  },
+  "lead": {
+    "en": "SDET with 5+ years of test automation for fintech, banking, delivery, B2B analytics and CRM systems.",
+    "ru": "SDET, 5+ лет в автоматизации тестирования: финтех, банки, доставка, B2B-аналитика и CRM-системы."
+  },
+  "button-cv": {
+    "en": "Download CV (PDF)",
+    "ru": "Скачать CV (PDF)"
+  },
+  "button-telegram": {
+    "en": "Message on Telegram",
+    "ru": "Написать в Telegram"
+  },
+  "label-profile": {
+    "en": "PROFILE",
+    "ru": "ПРОФИЛЬ"
+  },
+  "label-lines": {
+    "en": "04 LINES",
+    "ru": "04 СТРОКИ"
+  },
+  "code-name": "\"Arman Beokash\"",
+  "code-stack": "[\"Python\", \"Pytest\", \"Playwright\", \"Selenium\"]",
+  "code-tests": "[\"API\", \"UI\", \"E2E\", \"Integration\", \"Kafka\", \"Mobile\"]",
+  "code-now": "\"QA Automation Engineer @ ToYou, remote\"",
+  "summary-1": {
+    "en": "QA Automation Engineer (SDET) with 5+ years of experience in test automation for fintech, banking, delivery/logistics, B2B analytics and enterprise CRM systems. Reduced manual QA effort by 50%+ and regression time by 30–40%.",
+    "ru": "QA Automation Engineer (SDET), 5+ лет опыта в автоматизации тестирования для финтеха, банков, доставки и логистики, B2B-аналитики и корпоративных CRM-систем. Сокращение ручного тестирования на 50%+ и времени регресса на 30–40%."
+  },
+  "summary-2": {
+    "en": "I build and maintain test automation frameworks in Python (Pytest, Requests) and JavaScript (Playwright, Jest) covering API, UI, end-to-end, integration and regression testing. I integrate automated tests into CI/CD pipelines (Jenkins, Docker) and test microservices and event-driven systems (Apache Kafka).",
+    "ru": "Разрабатываю и поддерживаю фреймворки автотестов на Python (Pytest, Requests) и JavaScript (Playwright, Jest): API, UI, сквозное, интеграционное и регрессионное тестирование. Встраиваю автотесты в CI/CD-пайплайны (Jenkins, Docker), тестирую микросервисы и событийные системы (Apache Kafka)."
+  },
+  "stat-1-value": "60%",
+  "stat-1-label": {
+    "en": "higher automated test coverage at ToYou",
+    "ru": "рост покрытия автотестами в ToYou"
+  },
+  "stat-2-value": "40%",
+  "stat-2-label": {
+    "en": "fewer post-release defects at ToYou",
+    "ru": "меньше дефектов после релиза в ToYou"
+  },
+  "stat-3-value": {
+    "en": "3,500+",
+    "ru": "3 500+"
+  },
+  "stat-3-label": {
+    "en": "automated unit and integration tests at Sber",
+    "ru": "модульных и интеграционных автотестов в Сбере"
+  },
+  "jobs-total": "4 passed, 1 running",
+  "education-school": {
+    "en": "Moscow Power Engineering Institute",
+    "ru": "Московский энергетический институт"
+  },
+  "education-degree": {
+    "en": "Bachelor's degree in Automation of Technological Processes and Production",
+    "ru": "Бакалавр, «Автоматизация технологических процессов и производств»"
+  },
+  "education-period": {
+    "en": "2015 — 2019, Moscow, Russia",
+    "ru": "2015 — 2019, Москва, Россия"
+  },
+  "section-languages": {
+    "en": "Languages",
+    "ru": "Языки"
+  },
+  "lang-1-name": {
+    "en": "Russian",
+    "ru": "Русский"
+  },
+  "lang-1-level": {
+    "en": "Native",
+    "ru": "Родной"
+  },
+  "lang-2-name": {
+    "en": "English",
+    "ru": "Английский"
+  },
+  "lang-2-level": {
+    "en": "Upper-Intermediate (B2)",
+    "ru": "Выше среднего (B2)"
+  },
+  "section-contact": {
+    "en": "Contact me",
+    "ru": "Контакты"
+  },
+  "contact-telegram": "@arname",
+  "contact-email": "beokash12@gmail.com",
+  "contact-linkedin": "linkedin.com/in/arname",
+  "contact-github": "github.com/master-craftsman",
+  "footer-name": "Arman Beokash, 2026",
+  "role": "QA Automation Engineer",
+  "job-toyou-period": {
+    "en": "Aug 2024 — Present",
+    "ru": "авг 2024 — сейчас"
+  },
+  "job-toyou-location": {
+    "en": "Remote",
+    "ru": "Удалённо"
+  },
+  "job-toyou-title": "QA Automation Engineer",
+  "job-toyou-company": "ToYou",
+  "job-tages-period": {
+    "en": "May 2023 — Aug 2024",
+    "ru": "май 2023 — авг 2024"
+  },
+  "job-tages-location": {
+    "en": "Tashkent, Uzbekistan",
+    "ru": "Ташкент, Узбекистан"
+  },
+  "job-tages-title": "QA Automation Engineer",
+  "job-tages-company": "Tages Jump",
+  "job-bind-period": {
+    "en": "Oct 2022 — May 2023",
+    "ru": "окт 2022 — май 2023"
+  },
+  "job-bind-location": {
+    "en": "Remote",
+    "ru": "Удалённо"
+  },
+  "job-bind-title": "QA Automation Engineer",
+  "job-bind-company": "Bind",
+  "job-sber-period": {
+    "en": "Nov 2021 — Sep 2022",
+    "ru": "ноя 2021 — сен 2022"
+  },
+  "job-sber-location": {
+    "en": "Moscow, Russia",
+    "ru": "Москва, Россия"
+  },
+  "job-sber-title": "QA Automation Engineer",
+  "job-sber-company": {
+    "en": "Sber",
+    "ru": "Сбер"
+  },
+  "job-del-period": {
+    "en": "Jun 2021 — Nov 2021",
+    "ru": "июн 2021 — ноя 2021"
+  },
+  "job-del-location": {
+    "en": "Moscow, Russia",
+    "ru": "Москва, Россия"
+  },
+  "job-del-title": "QA Engineer",
+  "job-del-company": {
+    "en": "Digital Economy League",
+    "ru": "Лига цифровой экономики"
+  },
+  "skills-languages": {
+    "en": "Programming languages",
+    "ru": "Языки программирования"
+  },
+  "skill-python": "Python",
+  "skill-javascript": "JavaScript",
+  "skill-sql": "SQL",
+  "skills-automation": {
+    "en": "Test automation",
+    "ru": "Автоматизация"
+  },
+  "skill-pytest": "Pytest",
+  "skill-playwright": "Playwright",
+  "skill-selenium": "Selenium",
+  "skill-jest": "Jest",
+  "skill-requests": "Requests",
+  "skill-pandas": "Pandas",
+  "skill-test-automation-framework-design": {
+    "en": "Test automation framework design",
+    "ru": "Разработка тестовых фреймворков"
+  },
+  "skills-types": {
+    "en": "Testing types",
+    "ru": "Виды тестирования"
+  },
+  "skill-api-testing": {
+    "en": "API testing (REST, SOAP)",
+    "ru": "API (REST, SOAP)"
+  },
+  "skill-ui-testing": {
+    "en": "UI testing",
+    "ru": "UI"
+  },
+  "skill-end-to-end-testing": {
+    "en": "End-to-end (E2E) testing",
+    "ru": "Сквозное (E2E)"
+  },
+  "skill-integration-testing": {
+    "en": "Integration testing",
+    "ru": "Интеграционное"
+  },
+  "skill-unit-testing": {
+    "en": "Unit testing",
+    "ru": "Модульное"
+  },
+  "skill-regression-testing": {
+    "en": "Regression testing",
+    "ru": "Регрессионное"
+  },
+  "skill-smoke-testing": {
+    "en": "Smoke testing",
+    "ru": "Smoke"
+  },
+  "skill-mobile-testing": {
+    "en": "Mobile testing (Android, iOS)",
+    "ru": "Мобильное (Android, iOS)"
+  },
+  "skill-manual-exploratory-testing": {
+    "en": "Manual & exploratory testing",
+    "ru": "Ручное и исследовательское"
+  },
+  "skills-tools": {
+    "en": "CI/CD & tools",
+    "ru": "CI/CD и инструменты"
+  },
+  "skill-jenkins": "Jenkins",
+  "skill-docker": "Docker",
+  "skill-git": "Git",
+  "skill-ci-cd-pipelines": {
+    "en": "CI/CD pipelines",
+    "ru": "CI/CD-пайплайны"
+  },
+  "skill-postman": "Postman",
+  "skill-jira": "Jira",
+  "skill-confluence": "Confluence",
+  "skills-architecture": {
+    "en": "Architecture",
+    "ru": "Архитектура"
+  },
+  "skill-microservices": {
+    "en": "Microservices",
+    "ru": "Микросервисы"
+  },
+  "skill-event-driven-architecture": {
+    "en": "Event-driven architecture",
+    "ru": "Событийная архитектура"
+  },
+  "skill-apache-kafka": "Apache Kafka",
+  "skill-rest-apis": {
+    "en": "REST APIs",
+    "ru": "REST API"
+  },
+  "skills-methods": {
+    "en": "Methodologies",
+    "ru": "Методологии"
+  },
+  "skill-agile": "Agile",
+  "skill-test-driven-development": {
+    "en": "Test-driven development (TDD)",
+    "ru": "TDD"
+  },
+  "skill-data-driven-testing": "Data-driven testing (DDT)",
+  "skill-test-strategy": {
+    "en": "Test strategy",
+    "ru": "Стратегия тестирования"
+  },
+  "skill-release-validation": {
+    "en": "Release validation",
+    "ru": "Валидация релизов"
+  },
+  "contact-github-mobile": "master-craftsman",
+  "job-toyou-about": {
+    "en": "Fast-growing delivery platform in MENA with 500K+ monthly users",
+    "ru": "Быстрорастущая платформа доставки в регионе MENA, 500 тыс.+ пользователей в месяц"
+  },
+  "job-toyou-result-1": {
+    "en": "Led test automation with Playwright and Pytest (Python), increasing automated test coverage by 60% and reducing post-release defects by 40%.",
+    "ru": "Ведение автоматизации на Playwright и Pytest (Python): покрытие автотестами выросло на 60%, дефектов после релиза стало на 40% меньше."
+  },
+  "job-toyou-result-2": {
+    "en": "Integrated Docker-based test environments into Jenkins CI/CD pipelines, cutting regression testing time by 35%.",
+    "ru": "Интеграция тестовых окружений на Docker в CI/CD-пайплайны Jenkins: регрессионное тестирование проходит на 35% быстрее."
+  },
+  "job-toyou-result-3": {
+    "en": "Performed manual testing on demand to support daily releases and remove sprint bottlenecks.",
+    "ru": "Ручное тестирование по запросу для ежедневных релизов и устранения узких мест в спринтах."
+  },
+  "job-tages-about": {
+    "en": "B2B analytics startup with Kafka-based microservices",
+    "ru": "B2B-стартап в сфере аналитики с микросервисами на Kafka"
+  },
+  "job-tages-result-1": {
+    "en": "Developed UI and API test automation in JavaScript with Playwright and Jest, speeding up QA cycles 2×.",
+    "ru": "Разработка UI- и API-автотестов на JavaScript с Playwright и Jest: циклы QA ускорились в 2 раза."
+  },
+  "job-tages-result-2": {
+    "en": "Tested Kafka-based microservices from an early stage, validating event-driven data flows.",
+    "ru": "Тестирование микросервисов на Kafka с ранней стадии, проверка событийных потоков данных."
+  },
+  "job-tages-result-3": {
+    "en": "Embedded automated tests into CI pipelines in collaboration with the DevOps team.",
+    "ru": "Встраивание автотестов в CI-пайплайны совместно с командой DevOps."
+  },
+  "job-bind-about": {
+    "en": "Fintech company building microservice-based loan platforms",
+    "ru": "Финтех-компания, кредитные платформы на микросервисах"
+  },
+  "job-bind-result-1": {
+    "en": "Built a reusable Python API test automation framework on Requests, reducing test creation time by 30% and speeding up onboarding of new QA engineers.",
+    "ru": "Создание переиспользуемого фреймворка для API-автотестов на Python и Requests: тесты создаются на 30% быстрее, новые QA-инженеры быстрее входят в работу."
+  },
+  "job-bind-result-2": {
+    "en": "Owned the backend QA strategy, including release validation and smoke testing.",
+    "ru": "Ответственность за стратегию тестирования бэкенда, включая валидацию релизов и smoke-тестирование."
+  },
+  "job-bind-result-3": {
+    "en": "Performed end-to-end mobile testing of user flows on Android and iOS.",
+    "ru": "Сквозное (E2E) тестирование пользовательских сценариев на Android и iOS."
+  },
+  "job-sber-about": {
+    "en": "Largest bank in Eastern Europe with 100M+ clients",
+    "ru": "Крупнейший банк Восточной Европы, 100 млн+ клиентов"
+  },
+  "job-sber-result-1": {
+    "en": "Wrote 3,500+ automated unit and integration tests for backend services used by 500K+ corporate clients.",
+    "ru": "Более 3 500 модульных и интеграционных автотестов для бэкенд-сервисов, которыми пользуются 500 тыс.+ корпоративных клиентов."
+  },
+  "job-sber-result-2": {
+    "en": "Applied data-driven testing (DDT) with Pandas to generate test scenarios and cover edge cases.",
+    "ru": "Data-driven testing (DDT) с Pandas: генерация тестовых сценариев и покрытие граничных случаев."
+  },
+  "job-sber-result-3": {
+    "en": "Maintained the regression test suite, reducing flaky test failures by 20%+.",
+    "ru": "Поддержка регрессионного набора: нестабильных падений тестов стало меньше на 20%+."
+  },
+  "job-del-about": {
+    "en": "National digital initiative integrating CRM and citizen services",
+    "ru": "Национальная цифровая инициатива: интеграция CRM и сервисов для граждан"
+  },
+  "job-del-result-1": {
+    "en": "Performed manual and exploratory testing of Siebel CRM and SOAP APIs.",
+    "ru": "Ручное и исследовательское тестирование Siebel CRM и SOAP API."
+  },
+  "job-del-result-2": {
+    "en": "Logged 300+ defects and improved acceptance testing consistency by 25%.",
+    "ru": "Более 300 заведённых дефектов, согласованность приёмочного тестирования выше на 25%."
+  },
+  "job-del-result-3": {
+    "en": "Worked closely with business analysts and developers on triage of complex defects.",
+    "ru": "Разбор сложных дефектов вместе с бизнес-аналитиками и разработчиками."
+  },
+  "title-1": "QA Automation",
+  "title-2": "Engineer"
+}

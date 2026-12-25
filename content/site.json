@@ -1,0 +1,28 @@
+{
+  "en": {
+    "locale": "en_US",
+    "meta": {
+      "title": "Arman Beokash — QA Automation Engineer (SDET), Python, Playwright, Pytest",
+      "description": "QA Automation Engineer (SDET) with 5+ years in test automation: Python, Pytest, Playwright, API and UI testing, CI/CD, Kafka. Fintech, banking, delivery. Remote."
+    },
+    "ui": {
+      "skip": "Skip to content",
+      "menu": "Menu",
+      "language": "Language",
+      "photoAlt": "Portrait of Arman Beokash"
+    }
+  },
+  "ru": {
+    "locale": "ru_RU",
+    "meta": {
+      "title": "Arman Beokash — QA Automation Engineer (SDET), Python, Playwright, Pytest",
+      "description": "QA Automation Engineer (SDET), 5+ лет в автоматизации тестирования: Python, Pytest, Playwright, API и UI, CI/CD, Kafka. Финтех, банки, доставка. Удалённо."
+    },
+    "ui": {
+      "skip": "Перейти к содержанию",
+      "menu": "Меню",
+      "language": "Язык",
+      "photoAlt": "Портрет: Arman Beokash"
+    }
+  }
+}

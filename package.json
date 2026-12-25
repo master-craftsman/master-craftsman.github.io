@@ -1,0 +1,11 @@
+{
+  "name": "cv-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "sync": "node sync.mjs",
+    "build": "node build.mjs",
+    "start": "node build.mjs && node serve.mjs"
+  }
+}
